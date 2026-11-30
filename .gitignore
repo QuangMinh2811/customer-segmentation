@@ -1,0 +1,15 @@
+# Data files (too big for GitHub - anyone can download the dataset themselves)
+data/
+*.xlsx
+*.csv
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment / editor
+.env
+.venv/
+.vscode/
