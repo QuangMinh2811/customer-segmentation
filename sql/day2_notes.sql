@@ -1,6 +1,5 @@
 -- =========================================================
 -- Day 2 - SQL notes (SQLBolt lessons 1-6)
--- Write the query in your own words, and a comment explaining it.
 -- =========================================================
 
 -- 1. SELECT + WHERE (e.g. all transactions from Australia)
