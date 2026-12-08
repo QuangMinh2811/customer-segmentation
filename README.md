@@ -40,10 +40,13 @@ SQL (SQLite) · Python (pandas, scikit-learn) · Power BI
 3. `python load_data.py`
 
 ## Data quality issues found
-_To fill in on Day 4_
+-missing customer_id 243,007 rows (22.8%), negative quantity without C 3,457, missing description 4,382, non-product codes 62 codes.
+
 
 ## Key findings
-_To fill in as the project progresses_
+-Removing the non-product codes cut total revenue from £20.97M to £20.11M, so about £860k (4%) was postage and fees.
+-I found that two top-10 products came from orders that were cancelled within minutes.
+
 
 ## Recommendations
-_To fill in at the end_
+-filtering out cancellations isn't the same as subtracting them. To get true revenue, need to net them: count sales as positive and cancellations as negative.
